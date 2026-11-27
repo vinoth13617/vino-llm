@@ -1,0 +1,54 @@
+
+VinoLLM is my own language model.
+We are building a decoder-only Transformer.
+The model learns by predicting the next token.
+JavaScript is a programming language.
+TypeScript adds static types to JavaScript.
+React is used to build user interfaces.
+Next.js is a React framework.
+Python is used for machine learning.
+PyTorch provides tensor operations and neural networks.
+A tokenizer converts text into token identifiers.
+A Transformer uses attention mechanisms.
+Self attention helps the model understand context.
+
+function add(a, b) {
+    return a + b;
+}
+
+function greet(name) {
+    return "Hello " + name;
+}
+
+const message = "Welcome to VinoLLM";
+console.log(message);
+
+const users = ["Vinoth", "Developer", "Engineer"];
+
+function calculateTotal(items) {
+    return items.reduce((total, item) => total + item.price, 0);
+}
+
+class Transformer {
+    constructor(config) {
+        this.config = config;
+    }
+
+    forward(input) {
+        return input;
+    }
+}
+
+import React from "react";
+
+export default function Home() {
+    return <h1>Welcome to VinoLLM</h1>;
+}
+
+def calculate_sum(a, b):
+    return a + b
+
+def greet_user(name):
+    return f"Hello {name}"
+
+print("VinoLLM training started")
